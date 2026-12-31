@@ -107,7 +107,7 @@ window.TIFA_DATA = {
           targetType: 'ATT&CK technique',
           method: 'rule-derived',
           provenanceClass: 'inference',
-          rule: 'CR03',
+          rule: 'R-KW01',
           evidence: 'description matches technique keywords'
         },
         {
